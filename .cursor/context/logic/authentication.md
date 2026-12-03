@@ -1,0 +1,1 @@
+- **No Hardcoded Secrets:** NEVER hardcode API URLs, tokens, passwords, or secret keys. Always assume the use of environment variables (e.g., `import.meta.env` or `process.env`).

@@ -1,0 +1,1 @@
+- **Mobile First:** All layouts and CSS rules must be designed Mobile First by default and be responsive by default.

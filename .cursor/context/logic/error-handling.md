@@ -1,0 +1,1 @@
+- **Explicit Error Handling:** Never swallow errors silently (e.g., empty `catch` blocks). Errors must be explicitly logged. If there is no context about this topic in the project, ask for it.
